@@ -4,15 +4,15 @@
 
 **ID:** X48 · **Area:** Simulated optical satellite sequences, vessel behaviour recognition, compact temporal ML · **Status:** Ready for a bounded feasibility pilot; three-person research scope remains conditional on data and contribution depth.
 
-**Updated:** 10 November 2026, incorporating the simulation-first decision and review revisions 1-3. Original literature checks were recorded on 4 November; later targeted checks are identified in the [review decision log](x48-review-response-and-revision-log.md). This is a research plan, not an implemented result or exhaustive novelty audit.
+**Updated:** 15 November 2026, revision 4. Incorporates the removal of the short-clip cap, additional contribution candidates and the latest proposed workload. This is a plan, not an implemented result or exhaustive novelty audit.
 
-> **Current scope:** The supervisor supports starting with simulation only and attempting real-satellite verification later if possible. Real footage is therefore an optional extension, not an initial go/no-go requirement. The [detailed workload and protocol brief, revision 3](x48-simulation-first-workload-and-review-brief.md) supplies the full experimental specification. This report preserves the broader literature/dataset context while reflecting the same current direction.
+> **Current scope:** Simulation-first, with variable-duration episodes and optional later real verification. Real clip length does not cap simulation duration. The [workload brief, revision 4](x48-simulation-first-workload-and-review-brief.md) is the current experimental specification. The latest three-member allocation remains proposed pending pilot evidence and team/supervisor selection.
 
 ## 1. What the project would do
 
 AIS (Automatic Identification System) provides recorded vessel positions and movement information. The project uses those paths to generate **synthetic optical satellite-style image sequences**, then trains models to recognise observable movement from the images or tracks extracted from them. The intended classifier inputs exclude the vessel's AIS messages; the simulator keeps reference positions and labels separately for evaluation.
 
-Three connected behaviour families divide the research: **A**, individual movement such as transit, turning and deceleration-to-stop; **B**, pairwise movement such as closing, separating, co-moving and passing; **C**, repeated movement patterns distinguishable from isolated turns within a supported observation burst. Sustained near-stationary motion and completed loops remain conditional on adequate source evidence. Zone crossing is a possible extension rather than a core research package.
+The proposed research allocation is **A: visual–motion fusion**, **B: intermittent-observation learning**, and **C: interaction recognition under identity uncertainty**. Local manoeuvres, longer repeated patterns and multi-stage interactions are possible targets when adequately supported. Different class lists alone are not three research contributions.
 
 The core chain is: **recorded AIS → source-supported operational labels → timestamped synthetic optical frames → detector/tracker → behaviour models → held-out synthetic evaluation**. Real-video verification may be added later. Correctly spaced frames can suffice; smooth cinematic video is unnecessary. A 2D renderer is the starting choice, and generative AI is not required. A rendered sequence is an assumed observation of the reference path, not a new real observation between AIS samples.
 
@@ -22,9 +22,9 @@ The target is observable movement, not actual intent, fishing gear use, cargo tr
 
 **Working objective:** Develop and evaluate vessel movement behaviour classifiers using AIS-driven synthetic optical satellite image sequences under varied observation conditions.
 
-**Question:** Under a declared finite-burst simulated observation model, when do quality-aware, pairwise and multi-scale temporal models improve recovery of operational movement patterns over tuned rules and feature models given the same observations?
+**Question:** When do visual–motion fusion, gap-aware temporal learning and association-aware interaction models improve recognition under variable-duration and intermittent simulated observations, relative to strong alternatives given matched information and budgets?
 
-**Candidate contribution:** A reproducible investigation of local-state recoverability and observation-quality inputs (A), interaction recognition under pair-selection and identity errors (B), and partial-pattern recognition at equal available history (C). A shared comparison tests whether rendered-image extraction creates useful error structure beyond parametric coordinate noise.
+**Candidate contribution:** Three attributable method investigations, with shared image-generation/extraction controls. Observation schedules are experimental assumptions; longer simulations are not evidence of real satellite coverage.
 
 **Novelty remains conditional.** AIS classification, sparse/compressed-track event recognition, synthetic maritime imagery and satellite snapshot activities already exist. Different behaviour lists, another renderer or generic robustness experiments alone are insufficient. Removing mandatory real verification also removes synthetic-to-real improvement as an initial contribution; a potential gap in a full real-transfer pipeline cannot be claimed as a completed simulation-only contribution. Each student needs a precise comparison with the closest studies and a specific attributable finding. A well-supported baseline win or null result may still be useful.
 
@@ -46,10 +46,10 @@ The target is observable movement, not actual intent, fishing gear use, cargo tr
 | [Snapir et al., fisheries classification from Sentinel-1 SAR detections, *Remote Sensing* (2019)](https://www.mdpi.com/2072-4292/11/3/353) | Trains a random forest on AIS-derived position, estimated vessel length, distance to shore and time to identify **fishing-vessel type**, then applies it to SAR detections. Reports 58% precision for the fishing class on AIS evaluation and compares satellite count trends with AIS-derived maps. | A real AIS→satellite-detector transfer precedent, but **not image-sequence behaviour recognition** and not evidence that an individual detected vessel is actively fishing. |
 | [Fridman et al., *Satellite Detection of Moving Vessels in Marine Environments*, AAAI (2019)](https://ojs.aaai.org/index.php/AAAI/article/view/4998) | Predicts vessel movement from AIS to choose future satellite observation windows. | Satellite/AIS movement prediction exists. Its predictive input is AIS, and the question is where/when to observe, not image-only recognition of an observed vessel's movement class. |
 | [SatRMOT project and dataset](https://satrmot.github.io/) | Reannotates satellite-video tracking datasets with natural-language references involving motion direction/status, position and context; reports 523 videos and a ship-category expression subset. | A closer **motion-description** precedent than tracking alone. Its expressions are for referring to tracked objects, not the proposed operational maritime event classes. Audit ship expressions and source-video overlap before claiming a distinct benchmark. |
-| [Chen et al., AIS movement classification, *Ocean Engineering* (2020)](https://doi.org/10.1016/j.oceaneng.2020.108182) | CNN classification of static, normal navigation and manoeuvring from AIS trajectories. | Direct neighbour for A; individual movement classification itself is established. |
-| [Zhang et al., loitering detection and classification, *Ocean Engineering* (2022)](https://doi.org/10.1016/j.oceaneng.2022.111852) | Loitering detection and four trajectory-shape classes from AIS. | Direct neighbour for C; the proposed difference must concern supported partial observations and equal-history comparisons. |
+| [Chen et al., AIS movement classification, *Ocean Engineering* (2020)](https://doi.org/10.1016/j.oceaneng.2020.108182) | CNN classification of static, normal navigation and manoeuvring from AIS trajectories. | Relevant individual-movement precedent; individual movement classification itself is established. |
+| [Zhang et al., loitering detection and classification, *Ocean Engineering* (2022)](https://doi.org/10.1016/j.oceaneng.2022.111852) | Loitering detection and four trajectory-shape classes from AIS. | Direct neighbour for the longer-pattern alternative; the proposed difference must concern supported partial observations and equal-history comparisons. |
 | [CNN-Lite, *JMSE* (2025)](https://www.mdpi.com/2077-1312/13/12/2327) | Mooring, anchoring and sailing classification using AIS trajectory images. | A drawing of a trajectory differs from a rendered satellite scene, but the behaviour-learning task is an established precedent. |
-| [Al-Falouji et al., robust trajectory representations, *JMSE* (2026)](https://www.mdpi.com/2077-1312/14/5/507) | Robust/uncertainty-aware representation baselines and behavioural clustering; vessel type is an encoder-selection probe. | Narrows broad robustness claims without establishing duplication of the finite-burst image-derived task. |
+| [Al-Falouji et al., robust trajectory representations, *JMSE* (2026)](https://www.mdpi.com/2077-1312/14/5/507) | Robust/uncertainty-aware representation baselines and behavioural clustering; vessel type is an encoder-selection probe. | Narrows broad robustness claims without establishing duplication of the variable-duration image-derived task. |
 | [Guo et al., encounters from compressed trajectories, *Ocean Engineering* (2026)](https://doi.org/10.1016/j.oceaneng.2026.125198) | Encounter identification with information-degradation and reliability analysis. | B must distinguish visual tracking/identity and candidate-pair failures from compression alone. |
 | [Xu et al., wandering trajectory extraction/classification (2024)](https://zghh.cinnet.cn/en/article/doi/10.3969/j.issn.1000-4653.2024.02.001) | Douglas-Peucker extraction and four wandering shapes classified using ResNet50. | C needs a partial-visibility/model comparison beyond relabelling trajectory shapes. |
 | [Mayra et al., recreational vessel detection, *Remote Sensing of Environment* (2025)](https://doi.org/10.1016/j.rse.2025.114791) | Sentinel-2 small/recreational vessel detection; 8,768 annotations; reported test F1 0.863. | Small-boat detection in free optical imagery is established. Boxes can include wakes; the result is not a universal vessel-size guarantee. |
@@ -60,7 +60,7 @@ Recent AIS-labelled [Sentinel-2 ship-type classification](https://www.sciencedir
 
 | Dataset | What it contains / best role | Missing piece or caveat |
 |---|---|---|
-| **Preferred: [original Brest AIS release, Ray et al.](https://zenodo.org/records/1167595)** | Recorded paths and simultaneous groups from the same six-month setting as the composite-event study. The release lists a separate 201.4 MB AIS archive; inspect `nari_dynamic.csv`. | Published availability is confirmed; local download/parsing, source cadence, cleaning, component licences and retained class counts remain pilot tasks. Original positions are preferable to compressed synopses for checking short-burst motion. |
+| **Preferred: [original Brest AIS release, Ray et al.](https://zenodo.org/records/1167595)** | Recorded paths and simultaneous groups from the same six-month setting as the composite-event study. The release lists a separate 201.4 MB AIS archive; inspect `nari_dynamic.csv`. | Published availability is confirmed; local download/parsing, source cadence, cleaning, component licences and retained class counts remain pilot tasks. Original positions are preferable to compressed synopses for checking local-motion motion. |
 | **Paired candidate: [Composite Maritime Events](https://zenodo.org/records/2557290)** | About 4 million rule-recognised events over six months near Brest; event definitions/intervals may locate useful segments in the original position data. | Validate vessel IDs, times/time zones, preprocessing and interval boundaries before joining. Labels are operational rules, not complete independent truth. Long-event labels do not automatically describe a short rendered fragment, and not all proposed classes are supplied. |
 | [US Marine Cadastre AIS](https://marinecadastre.gov/ais/) | Optional larger-track background source. | The [2025 product documentation](https://catalog.data.gov/dataset/nationwide-automatic-identification-system-2025) states one-minute filtering. Denser rendering cannot establish second-level manoeuvres between those points. Audit other years separately. |
 | [Danish Maritime Authority historical AIS](https://www.dma.dk/safety-at-sea/navigational-information/ais-data) | Fallback if usable Brest subsets are inadequate. | Actual download, terms, per-vessel cadence and simultaneous-event support remain to be tested; archive existence does not guarantee dense examples. |
@@ -90,16 +90,16 @@ The [Brest dataset paper](https://doi.org/10.1016/j.dib.2019.104141) links the o
 3. **Partition before sampling and rendering.** Use the vessel-disjoint protocol in Section 7. Keep all windows and altered renders attached to their source group; preserve genuine simultaneous groups for interactions.
 4. **Generate a simple observation pipeline.** Start with 2D top-down ship sprites on sea backgrounds, consistent appearance through each clip, declared camera geometry, blur/downsampling and bounded image variation. Use a small pretrained detector and lightweight tracker rather than training detection from scratch. Export reference boxes/masks, true IDs and timestamps separately from model inputs.
 5. **Compare observation levels.** Use perfect reference tracks for sanity checks, corrupted-coordinate observations for controlled experiments, and detector/tracker outputs from rendered images for the simulated image-pipeline test. If image extraction is absent, report a simulated track study rather than demonstrated image-sequence classification.
-6. **Investigate the three behaviour packages.** Use a compact GRU or 1D-CNN family, shared baselines and task-specific comparisons; limit C initially to two temporal scales. Teams can begin on the coordinate interface while rendering is developed, avoiding a shared infrastructure bottleneck.
+6. **Investigate the three proposed method packages.** A uses baseline image features and observed tracks; B uses cached tracks and timestamps; C uses baseline candidate associations. Keep encoders and temporal models compact, and freeze shared inputs for independent comparisons before integration.
 7. **Test held-out simulation settings and reliability.** Measure error, coverage and tracking failures under changed observation conditions. Real verification/adaptation may be added later using separate development and final test footage.
 
 ### 5.1 Declared observation contract
 
-These are proposed experimental defaults to test in the pilot, not validated parameters or a claim of exact sensor replication. [Planet documents SkySat videos of 30-120 seconds](https://docs.planet.com/data/imagery/skysat/); this anchors burst duration only, not the renderer's pixel scale or optical realism.
+These are proposed experimental settings, not validated sensor parameters. There is no duration cap inherited from real video products. Choose source-supported episode lengths and model windows separately; measure resource costs before scaling.
 
 | Item | Core setting and limitation |
 |---|---|
-| Physical duration | Begin with 60-second scenes; extend to at most 120 seconds if source examples and compute support it. Evaluate shorter prefixes. Never speed up a long AIS voyage to fit. |
+| Physical duration | Choose bounded duration bands after auditing the target behaviours and source AIS. Longer episodes are in scope; preserve physical time and distinguish episode length from recorded clip length. |
 | Source cadence/support | Inspect received AIS gaps. Use task-specific support with recorded points bracketing scene boundaries and limits on boundary offsets/internal gaps. Counts alone are insufficient. Interpolated motion is explicitly assumed. |
 | Frame interval | Initially one rendered frame per second; compare 2- and 5-second intervals on matched scenes. Denser frames add no new recorded AIS evidence. |
 | Pixel sampling/field | Start at 2 m/pixel over a fixed 1,024 m square field, giving 512 x 512 pixels. Test 1/2/4 m per pixel only with the same physical field and declared raster sizes/resizing. Blur and contrast also affect effective resolution. |
@@ -107,15 +107,41 @@ These are proposed experimental defaults to test in the pilot, not validated par
 | Visibility | Specify task-dependent maximum visible gap/minimum evidence. A vessel leaving the field is censored; do not silently move the camera or remove the loss from coverage reporting. |
 | Decision timing | Primary predictions use currently available trailing windows. Online delay measurements require causal filtering and no future-assisted interpolation/track repair; retrospective whole-clip results are separate. |
 
-The core does not assume hours of uninterrupted orbital video. Longer continuous simulations are hypothetical sensor/track stress experiments, not established applicability to a current video product. A completed loop is retained only if supported in the declared burst; long-duration loitering is not inferred from an uninformative short fragment.
+Long continuous observation is a declared simulation assumption, not a demonstrated satellite capability. Process episodes in bounded chunks, preserving timestamps and necessary state. Declare camera motion, field exits and coverage. Do not compress time or interpolate unsupported manoeuvres to create activity evidence.
+
+### Intermittent-observation experiment
+
+Separate **source episode duration**, **recording duration**, **revisit interval** (recording start to recording start), **frame rate**, and **model history**. Preserve physical timestamps. Longer source episodes can support repeated activities even when the classifier receives only intermittent recordings.
+
+| Schedule | Recorded time per hour | Purpose |
+|---|---|---|
+| 1-minute recording every 30 minutes | 2 minutes | More observation budget |
+| 1-minute recording every 60 minutes | 1 minute | Less frequent, longer recordings |
+| 30-second recording every 30 minutes | 1 minute | More frequent, shorter recordings at the same budget as the row above |
+
+These are hypothetical experimental schedules, not verified capabilities of a satellite. Choose duration/interval ranges after auditing AIS coverage and compute. Randomise recording phase relative to event onset, apply matched schedules to the same held-out source episodes, and retain all variants in the same partition. Schedule learning must not peek at future source AIS or ground-truth event times.
+
+Report two questions separately: (1) how a fixed model degrades as observations change, and (2) whether training/adapting a model for those conditions helps. Separate conditional classification from end-to-end event detection. Events wholly between recordings count as missed in full-event recall; detection failures, field exits, identity mistakes and abstentions remain visible in the denominators. Report event precision/recall, delay, risk–coverage, class balance and frame/runtime budget rather than accuracy alone. Equal-budget schedules test allocation, while unequal-budget schedules test the value of more evidence.
+
+After long gaps, vessel identity is unknown unless successfully associated. Main tests must use estimated associations; an oracle-identity experiment isolates the recognition effect. A boat may also leave the imaged area. State whether the experiment observes a fixed region, tiled coverage or a moving registered view. Adaptive scheduling is an optional later contribution, not a mandatory fourth package.
+
+### Detection, tracking and the computer-vision contribution
+
+The baseline pipeline uses computer vision for detection/tracking and temporal learning for movement classification. Direct video models and visual–track fusion also process time sequences; computer vision and time-series analysis are not mutually exclusive.
+
+Reuse a pretrained detector and existing tracker first. Fine-tune the detector on renderer-generated boxes only if the pilot shows a mismatch. Basic tracking can use an untrained association algorithm; learned association is optional. Measure misses and identity errors rather than assuming the pretrained pipeline works. Routine integration or fine-tuning is shared implementation, not automatically one student's research contribution.
+
+A specific detector/tracker improvement can replace another package if it has its own failure hypothesis, strong baselines and ablations. Reconnecting vessels across 30–60-minute gaps is a separate, potentially ambiguous problem from adjacent-frame tracking. Do not provide true simulator IDs to solve it silently.
+
+For fusion, use compact encoders and cached features. Compare images only, tracks only and both with identical histories. Synthetic wakes, hulls and backgrounds must not encode labels accidentally; preserve plausible physical cues but vary irrelevant appearance and reserve unseen assets for testing. Synthetic-only visual gains establish benefits under those rendering assumptions, not real-image transfer.
 
 ### 5.2 Source eligibility, stationary motion and ambiguity
 
 The [US Coast Guard Class A documentation](https://www.navcen.uscg.gov/ais-class-a-reports) describes reports every 2-10 seconds underway and every three minutes at anchor. These are not guaranteed received intervals in Brest or a rule for all AIS device classes. A universal six-points/ten-second-gap filter could disproportionately remove stationary examples; measure this rather than assume it happens.
 
-- **A:** For turning/deceleration, require original recorded displacements before and after the change and adequate boundary/gap support. Treat sustained near-stationary motion separately from deceleration-to-stop. Sparse agreeing endpoints do not confirm continuous stationarity; omit/narrow that target or label a constant-position stress simulation as assumption-based.
-- **B:** Both vessels need overlapping supported intervals, with recorded evidence for the relevant relative-motion phase. Close interpolated endpoints alone are insufficient.
-- **C:** Each claimed reversal/repetition must be supported by successive recorded displacements in the burst. A large point count cannot compensate for a gap over the decisive manoeuvre. Plot timestamps, positions, candidate labels and ambiguous examples during the pilot.
+- **Local motion:** For turning/deceleration, require original recorded displacements before and after the change and adequate boundary/gap support. Treat sustained near-stationary motion separately from deceleration-to-stop. Sparse agreeing endpoints do not confirm continuous stationarity; omit/narrow that target or label a constant-position stress simulation as assumption-based.
+- **Interactions:** Both vessels need overlapping supported intervals, with recorded evidence for the relevant relative-motion phase. Close interpolated endpoints alone are insufficient.
+- **Repeated patterns:** Each claimed reversal/repetition must be supported by successive recorded displacements in the episode. A large point count cannot compensate for a gap over the decisive manoeuvre. Plot timestamps, positions, candidate labels and ambiguous examples during the pilot.
 
 Freeze task-specific limits after development inspection. Report candidate/retained/excluded counts and reasons by candidate behaviour and available vessel category/device class, including unknown metadata, plus unique vessels, voyages and final independent groups. Pre-filter labels may be provisional where evidence is weak. Offline reference generation may use bracketing points; future AIS must not enter online classifier features.
 
@@ -145,7 +171,7 @@ The current proposal needs source-supported AIS paths and an explicit simulated 
 | Main rules baseline | Tune prediction smoothing, persistence and thresholds on development data while reference label definitions stay frozen. Keep raw-track rules as a diagnostic. |
 | Learned baselines | Feature classifier and compact temporal model given comparable observations, maximum history and quality/context information. Give A's quality variables to the feature baseline too. |
 | Rendering value | Match source paths, class mix, training volume, feature access and tuning budget for parametric-noise versus rendered-error training. Test both on the same held-out rendered detector/tracker outputs. Include temporally correlated noise so simple jitter is not the only comparator. |
-| C's temporal scales | Compare two-scale and single-scale models at identical maximum history/decision time with comparable capacity; more input alone does not establish an architectural gain. |
+| History and observation budget | Match histories for A's fusion and C's association comparisons. For B, separate fixed-model schedule degradation from improvements due to schedule-aware training; include equal-budget schedule comparisons. |
 
 Measure error correlation, size-dependent misses, fragmentation, merged detections and identity switches against simulation references. Rendering may provide useful structured failure diagnostics without increasing accuracy. If it adds neither useful error structure nor a useful comparison, simplify and explicitly reframe the result as a simulated track-observation study. A win on one renderer does not establish real-image transfer.
 
@@ -175,28 +201,70 @@ Optional real calibration requires reference tracking annotations to estimate tr
 
 ## 8. Three connected research contributions
 
-| Member | Behaviour family and question | Primary comparison and attributable result |
+The current **proposed allocation**, pending the feasibility pilot and team/supervisor selection, divides research by failure mechanism rather than merely by behaviour class. It replaces the earlier A/local, B/pairwise, C/short repeated-pattern allocation as the working recommendation.
+
+| Member | Research question and bounded method | Independent comparisons and deliverables |
 |---|---|---|
-| **A: Individual movement and recoverability** | Transit, turning and deceleration-to-stop; sustained near-stationary motion only if supported. When does estimated observation quality help recognition? | Same compact model with/without observable quality inputs, plus quality-informed feature and tuned-rule baselines. Report performance/coverage against cadence, pixel scale, noise and history, with retention by behaviour/category. Recoverability is method-dependent, not a universal physical limit. |
-| **B: Interactions and identity errors** | Closing/separating, co-moving and passing when the event is visible. Can relative temporal modelling distinguish interaction from chance proximity under identity/fragmentation errors? | Relative-motion rules, feature classifier and compact pairwise model on identical observed candidates. Report candidate recall, end-to-end event recall, false alerts and identity-error sensitivity. |
-| **C: Partial pattern recognition** | Repeated direction changes/back-and-forth versus isolated turn/transit; completed loops only within supported bursts. Does combining temporal scales improve recognition at equal available history? | Two-scale versus equal-history single-scale model and applicable shape baseline. Report accuracy/coverage versus visible prefix, false repeated-pattern alerts and optional delay at comparable recall. |
+| **A: Visual–motion fusion** | Does combining image features with observed trajectories improve individual movement/activity recognition when tracks are sparse or ambiguous? Train a compact image encoder or adapt a pretrained encoder, then fuse cached visual features with a small temporal model. | Tracks only, images only and fusion on identical observations; matched training/tuning effort; ablate fusion, appearance and motion cues. Measure macro-F1, calibration, compute and performance by observation quality. Hold out appearances/assets and test shortcut sensitivity. |
+| **B: Intermittent-observation learning** | Can a gap-aware temporal model retain useful evidence across recordings better than ordinary sequence models? Use timestamps, gap indicators and a bounded stateful model; study recording duration and revisit interval separately. | Fixed model under degraded schedules, then a separately reported schedule-trained model; tuned rules, ordinary temporal and missingness-aware baselines. Report complete-event recall, missed events, delay, classification, coverage and compute at equal observation budgets. A degradation plot alone does not replace the model investigation. |
+| **C: Interaction recognition under identity uncertainty** | Can bounded alternative associations reduce false interaction predictions when vessels cross or reappear after gaps? Train a compact pairwise model that uses association uncertainty. | Same observed candidates and tracker outputs for hard association, confidence-informed and uncertainty-aware models; oracle IDs diagnostic only. Measure event/stage precision and recall, false alerts, pair recall, identity errors and recovery after gaps. Include a probabilistic-event baseline. |
 
-**Shared engineering:** AIS preparation, generator, source labels, detector/tracker, splits/manifests, evaluation utilities, caching and interface. Dividing only generation/training/frontend would not establish three research contributions. Each student owns a task specification, hypothesis, primary comparison, bounded experiments and failure analysis. Different behaviour labels alone are insufficient novelty.
+Each student owns one hypothesis, a method specification, trained/adapted model, tuned baselines, ablations, error analysis and a separately attributable result. Shared engineering includes source preparation, basic renderer, label definitions, detector/tracker, partitions, caches and prototype. Three papers or independent systems are not required.
 
-The outputs can coexist: turning while approaching is possible. Specify hierarchical/multi-label decisions within each family. A studies local state/quality; B studies relationships between tracks; C studies repeated structure requiring more history than an isolated turn. Do not assign C an unavailable hours-long feed to create workload.
+**Dependency control:** A starts with baseline image crops/features and tracks; B starts with cached baseline tracks; C starts with baseline associations. Freeze those shared inputs for individual comparisons. Integrate proposed improvements only after individual evaluation, then remove each contribution in turn. B's main experiments should not depend on A's final fusion method, and C should not depend on B's proposed model.
 
-**C's feasibility gate:** Show timestamped source-position plots, candidate labels and recorded support for each repetition/reversal. Count distinct vessels, voyages, source manoeuvres and final dependency components by label and partition. Many overlapping windows/renders from a few manoeuvres do not establish independent support. Narrow/revise C only after inspecting these examples if its primary comparison cannot be supported; do not invent a replacement package in advance.
+**Targets:** choose a small source-supported set, such as turning/stopping, repeated motion and closing/co-moving/passing. Multi-stage approaching → remaining nearby → separating is conditional on full source support. Define stage intervals, overlaps and timing tolerances. More classes do not themselves establish novelty.
+
+**Alternative allocations:** retain translation/motion-preservation as a possible replacement for A; retain longer-pattern hierarchical modelling as another alternative, with local versus episode-level hypotheses explicitly separated. Gaps in real footage no longer exclude sustained patterns. Select three packages, not every candidate below. The [extended gap review](x48-additional-gaps-and-three-member-research-plan-2026-11-13.md) gives the earlier alternatives and methodological details; the allocation here incorporates the subsequent discussion of fusion and observation scheduling.
+
+### Candidate contribution register — alternatives, not a task checklist
+
+All entries remain evidence-bounded candidates. Overlapping entries should be combined; none is certified novel merely by appearing here.
+
+| # | Candidate contribution | Specific question |
+|---|---|---|
+| 1 | Motion-preserving translation | Improve appearance without distorting positions or paths? |
+| 2 | Long-sequence generation consistency | Limit accumulated drift, flicker and identity changes across chunks? |
+| 3 | Visual–motion fusion | Do image cues add useful information beyond tracks? |
+| 4 | Recognition under poor observations | Handle missing/blurred evidence and abstain appropriately? |
+| 5 | Longer-pattern recognition | Distinguish isolated manoeuvres from sustained/repeated patterns at equal history? |
+| 6 | Multi-stage interactions | Recognise ordered approach/proximity/separation stages? |
+| 7 | Interaction with uncertain identities | Propagate association ambiguity to reduce false events? |
+| 8 | Reconnecting across recordings | Recover vessel associations after long gaps without assuming identity? |
+| 9 | Observation frequency/duration analysis | Quantify missed events, recognition and delay across schedules? |
+| 10 | Intermittent-observation learning | Improve inference from irregular, separated recordings? |
+| 11 | Adaptive observation scheduling | Allocate a fixed recording budget using only evidence available so far? |
+| 12 | Shortcut-resistant simulation training | Learn movement instead of memorising renderer assets or backgrounds? |
+| 13 | Uncertain AIS–image pair supervision | Learn from imperfect alignment without displacing vessels? |
+| 14 | Behaviour-preserving stabilisation | Remove camera motion while retaining genuine manoeuvres? |
+| 15 | Small-vessel detection/tracking | Improve a measured failure involving tiny targets or occlusions? |
+| 16 | Uncertain activity labels | Learn robustly from rule boundaries and incomplete source evidence? |
+| 17 | Anomaly recognition | Separate unusual motion from observation/tracking errors? |
+
+Simulation/translation and temporal consistency already have substantial precedent. Generic missingness handling, probabilistic maritime events, early classification and satellite observation planning also exist. See the [translation review](x48-simulation-translation-literature-review-2026-11-13.md) and [additional literature review](x48-additional-gaps-and-three-member-research-plan-2026-11-13.md). A specific mechanism and discriminating comparison are still required for each selected package.
+
+### Additional classification targets and label limits
+
+| Target | Potential source/use | Limit |
+|---|---|---|
+| Vessel type | AIS static metadata and labelled ship imagery | Metadata completeness must be audited; a fishing-vessel type does not establish current fishing. An arbitrary rendered hull is not a verified reconstruction of the AIS vessel. |
+| Apparent fishing, anchoring, rendezvous or towing | Explicit operational definitions or existing activity annotations where available | Require task-matched source observations, durations and contextual inputs. Rule/model-derived labels remain weak evidence. |
+| Anomaly | Learn a declared reference population and flag departures | Unusual is not illegal; evaluate separation from sensor/tracker errors and avoid only trivial injected anomalies. |
+| Suspicious indicators | Specific measurable patterns, such as sustained proximity | Report the pattern, not inferred criminal intent. |
+| Special operations | No broad verified label set identified | Needs a precise activity definition and suitable examples; not a core promise. |
+
+[Global Fishing Watch apparent fishing documentation](https://globalfishingwatch.org/detailed-apparent-fishing-activity/) describes model-estimated activity; it is an optional candidate source, not an already joined dense trajectory dataset. [Vessel identity documentation](https://globalfishingwatch.org/datasets-and-code-vessel-identity/) describes registry/AIS-based type information. Existing availability does not establish matching timestamps, licence suitability or sufficient labels for this study. Composite Maritime Events remains the preferred event-definition companion to Brest; full-event labels must not be assigned indiscriminately to fragments.
 
 ## 9. Feasibility and go/no-go gates
 
-**Decision: ready for a bounded feasibility pilot under the supervisor-approved simulation-first scope.** The three-person contribution remains conditional on data support, especially C, and on precise differentiation from prior work. Real footage is not required for the initial pilot. Its absence limits claims rather than automatically cancelling the agreed starting direction.
+**Decision: ready for a bounded feasibility pilot under the supervisor-approved simulation-first scope.** The three-person contribution remains conditional on data support, including A’s usable visual cues and C’s independent encounters, and on precise differentiation from prior work. Real footage is not required for the initial pilot. Its absence limits claims rather than automatically cancelling the agreed starting direction.
 
 The project is planned around three students, approximately 6-8 implementation months and intermittent access to one modest GPU. Prototype rendering, extraction, training and storage must be measured rather than promised. A working interface demonstrates the research but is not a substitute for an individual contribution. The user waived the module's earlier avoid-crime preference for this project; no semantic illegality target is introduced.
 
 ### First 2-3 weeks: concrete pilot evidence
 
 1. **Data:** Download a bounded original Brest subset, inspect positions/cadence and candidate event intervals, test ID/time alignment, and record terms. Show post-filter and post-split counts, task-specific eligibility, boundary coverage and the effect of cross-partition exclusions.
-2. **Observations:** Show recorded-point evidence for retained labels, ambiguous fragments and C's repeated patterns under the declared burst. Do not replace missing evidence with interpolation or time compression.
+2. **Observations:** Show recorded-point evidence for retained labels, ambiguous fragments and long-pattern and interaction examples over their required histories. Do not replace missing evidence with interpolation or time compression.
 3. **Compute:** Demonstrate a small 2D generation/extraction run, cache compact tracks and measure runtime/storage/model memory. MP2Net is a precedent, not a compulsory software dependency; installation cost is a pilot consideration.
 4. **Research:** Each student identifies the nearest studies, one hypothesis, a primary fair comparison and a practical-effect criterion. Shared work must not be counted as three separate methodological contributions.
 
@@ -205,7 +273,7 @@ The project is planned around three students, approximately 6-8 implementation m
 | Stage | Shared milestone | Individual evidence |
 |---|---|---|
 | Months 1-2 | Versioned small dataset, generator, observation interface and baselines. | Supported task specification, split counts and initial comparison per student. |
-| Months 3-4 | Stable extraction/evaluation and bounded observation-stress matrix. | Main quality-input, pairwise and temporal-scale investigations. |
+| Months 3-4 | Stable extraction/evaluation and bounded observation-stress matrix. | Main fusion, intermittent-observation and interaction-uncertainty investigations. |
 | Months 5-6 | Frozen synthetic tests and integrated demonstration. | Paired results, coverage, failure analysis and writing. |
 | Months 7-8, if available | Replication/consolidation; optional real-data calibration or verification pilot. | Resolve weaknesses before adding scope. |
 
@@ -213,7 +281,7 @@ The project is planned around three students, approximately 6-8 implementation m
 
 ## 10. Current protocol and review history
 
-- [Detailed simulation-first workload and review brief, revision 3](x48-simulation-first-workload-and-review-brief.md): full task boundaries, observation assumptions, source support, partition/resampling algorithm and pilot requirements.
+- [Detailed simulation-first workload and review brief, revision 4](x48-simulation-first-workload-and-review-brief.md): full task boundaries, observation assumptions, source support, partition/resampling algorithm and pilot requirements.
 - [Review response and revision log](x48-review-response-and-revision-log.md): accepted, modified and declined suggestions, targeted source checks and methodological assistance acknowledgement.
 - [Research module and team criteria](../../../research-module-and-team-criteria.md): individual contribution, data and resource requirements.
 - [Earlier four-page beginner PDF](../../../output/pdf/satellite_vessel_behaviour_project_brief.pdf): literature/introduction reference; predates the simulation-first workload revisions and is not the current protocol.

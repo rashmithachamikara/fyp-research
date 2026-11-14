@@ -1,7 +1,29 @@
-# X48 review decisions: Revisions 2 and 3
+# X48 review decisions: Revisions 2–4
 
-**Date:** 10 November 2026  
+**Updated:** 15 November 2026; historical reviews dated 10 November 2026
 **Revised document:** [Simulation-first workload and review brief](x48-simulation-first-workload-and-review-brief.md)
+
+## Revision 4 — Scope correction and contribution expansion (13–15 November 2026)
+
+This section supersedes conflicting duration and allocation decisions in revisions 2–3 below. Historical review responses are preserved as a record, not current instructions.
+
+| Decision | Assessment and implemented change |
+|---|---|
+| Real video length previously limited the core to 60–120 seconds. | **Superseded by user clarification.** Simulation-only approval permits longer episodes. Duration follows behaviour, source support and resources, not real footage availability. No claim of actual continuous satellite coverage follows. |
+| Original A/local, B/pairwise, C/partial-pattern allocation | **Retained as historical; updated recommendation.** Current proposed allocation is A visual–motion fusion, B intermittent-observation learning, C interaction under identity uncertainty. The user has requested documentation, not confirmed a final allocation. |
+| Longer patterns and translation | **Retain as alternatives.** Long-pattern hierarchical modelling is reopened. Translation, drift/consistency and other candidate gaps remain options, not mandatory additions. |
+| Frequency and duration study | **Adopt as a proposed research component.** Distinguish episode duration, recording length, revisit interval, frame rate and model history. Include equal-budget schedules, random recording phase, missed-between-recording events and fixed-model versus adapted-model comparisons. Generic observation planning is established; a specific gap-aware method and comparison are required. |
+| Computer vision | **Clarify.** Detection/tracking already uses CV. Direct visual and hybrid models are options; fusion is now a proposed individual experiment. Control synthetic appearance shortcuts and match observation histories. |
+| Detection/tracking workload | **Shared baseline unless selected as research.** Reuse existing models; fine-tune only if needed. Specific improvements need a demonstrated failure and independent experiments. Long-gap re-identification must not use hidden simulator IDs. |
+| Advanced classification | **Conditional targets, not novelty claims.** Type, apparent fishing and operational events need appropriate labels/context. Anomaly is not illegality. No adequate broad special-operations label set has been established. GFW is a candidate source, not downloaded/joined data. |
+| Candidate register | **Record all 17 options.** Mark overlaps, uncertainty and alternatives. Do not turn the list into 17 deliverables or claim each is novel. |
+| Earlier methodological protections | **Preserve.** Task-specific AIS support, boundary coverage, equal-history baselines, causal inference, full denominators, vessel-disjoint splits and dependency-aware uncertainty remain in force. |
+
+The linked [additional gap review](x48-additional-gaps-and-three-member-research-plan-2026-11-13.md) contains the longer-sequence correction and earlier alternative allocations. The [simulation/translation review](x48-simulation-translation-literature-review-2026-11-13.md) supplies detailed prior work. The current brief/main proposal incorporate subsequent fusion and scheduling discussions. No new literature search, data audit, model run or novelty validation was performed in this documentation revision. Existing cited evidence and unresolved gates are retained.
+
+The optional beginner PDF is unchanged and is not the current protocol. The team must choose three coherent contributions after a bounded pilot; no real-video verification requirement is reinstated.
+
+## Historical revisions 2 and 3
 
 ## Scope of this revision
 
