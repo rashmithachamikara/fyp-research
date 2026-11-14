@@ -24,7 +24,7 @@ The proposal should say **AIS-free inference on simulated optical observations**
 
 ## 2. Scope, criteria and review limitations
 
-This extends the [simulation/translation review](x48-simulation-translation-literature-review-2026-11-13.md), and uses the [team criteria](../../../research-module-and-team-criteria.md). It does not silently revise the [main proposal](x48-satellite-vessel-behaviour-from-synthetic-sequences.md) or [revision-3 protocol](x48-simulation-first-workload-and-review-brief.md).
+This extends the [simulation/translation review](x48-simulation-translation-literature-review-2026-11-13.md), and uses the [team criteria](../../research-module-and-team-criteria.md). It does not silently revise the [main proposal](../../research-discovery/reports/gaps/x48-satellite-vessel-behaviour-from-synthetic-sequences.md) or [revision-3 protocol](x48-simulation-first-workload-and-review-brief.md).
 
 Selection criteria, applied qualitatively: precise difference from prior work; independent model investigation; testability without real video or new human annotations; public-data suitability; modest compute; useful null result; coherence with the shared objective. Unknown data suitability prevents a defensible numerical proposal score.
 

@@ -10,7 +10,7 @@ Review date: 13 November 2026. Scope: AIS-driven optical overhead vessel simulat
 
 The recommended first step is a comparative pilot, not a commitment to invent a new video generator. The original behaviour project remains simulation-first, as approved by the supervisor. Real satellite video is optional. Real still imagery can support appearance and detection evaluation but cannot establish real motion-behaviour performance.
 
-This review supplements, rather than silently replaces, the current [main proposal](x48-satellite-vessel-behaviour-from-synthetic-sequences.md) and [simulation-first review brief](x48-simulation-first-workload-and-review-brief.md). The proposed replacement workload below has not yet been adopted by the team or supervisor.
+This review supplements, rather than silently replaces, the current [main proposal](../../research-discovery/reports/gaps/x48-satellite-vessel-behaviour-from-synthetic-sequences.md) and [simulation-first review brief](x48-simulation-first-workload-and-review-brief.md). The proposed replacement workload below has not yet been adopted by the team or supervisor.
 
 ## 2. Search approach and limits
 

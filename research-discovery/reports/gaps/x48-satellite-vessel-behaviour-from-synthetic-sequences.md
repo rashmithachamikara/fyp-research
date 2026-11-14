@@ -6,7 +6,9 @@
 
 **Updated:** 15 November 2026, revision 4. Incorporates the removal of the short-clip cap, additional contribution candidates and the latest proposed workload. This is a plan, not an implemented result or exhaustive novelty audit.
 
-> **Current scope:** Simulation-first, with variable-duration episodes and optional later real verification. Real clip length does not cap simulation duration. The [workload brief, revision 4](x48-simulation-first-workload-and-review-brief.md) is the current experimental specification. The latest three-member allocation remains proposed pending pilot evidence and team/supervisor selection.
+> **Current scope:** Simulation-first, with variable-duration episodes and optional later real verification. Real clip length does not cap simulation duration. The [workload brief, revision 4](../../../projects/x48/x48-simulation-first-workload-and-review-brief.md) is the current experimental specification. The latest three-member allocation remains proposed pending pilot evidence and team/supervisor selection.
+
+Supporting documents and the historical project PDF are organised in the [X48 project directory](../../../projects/x48/README.md).
 
 ## 1. What the project would do
 
@@ -215,7 +217,7 @@ Each student owns one hypothesis, a method specification, trained/adapted model,
 
 **Targets:** choose a small source-supported set, such as turning/stopping, repeated motion and closing/co-moving/passing. Multi-stage approaching → remaining nearby → separating is conditional on full source support. Define stage intervals, overlaps and timing tolerances. More classes do not themselves establish novelty.
 
-**Alternative allocations:** retain translation/motion-preservation as a possible replacement for A; retain longer-pattern hierarchical modelling as another alternative, with local versus episode-level hypotheses explicitly separated. Gaps in real footage no longer exclude sustained patterns. Select three packages, not every candidate below. The [extended gap review](x48-additional-gaps-and-three-member-research-plan-2026-11-13.md) gives the earlier alternatives and methodological details; the allocation here incorporates the subsequent discussion of fusion and observation scheduling.
+**Alternative allocations:** retain translation/motion-preservation as a possible replacement for A; retain longer-pattern hierarchical modelling as another alternative, with local versus episode-level hypotheses explicitly separated. Gaps in real footage no longer exclude sustained patterns. Select three packages, not every candidate below. The [extended gap review](../../../projects/x48/x48-additional-gaps-and-three-member-research-plan-2026-11-13.md) gives the earlier alternatives and methodological details; the allocation here incorporates the subsequent discussion of fusion and observation scheduling.
 
 ### Candidate contribution register — alternatives, not a task checklist
 
@@ -241,7 +243,7 @@ All entries remain evidence-bounded candidates. Overlapping entries should be co
 | 16 | Uncertain activity labels | Learn robustly from rule boundaries and incomplete source evidence? |
 | 17 | Anomaly recognition | Separate unusual motion from observation/tracking errors? |
 
-Simulation/translation and temporal consistency already have substantial precedent. Generic missingness handling, probabilistic maritime events, early classification and satellite observation planning also exist. See the [translation review](x48-simulation-translation-literature-review-2026-11-13.md) and [additional literature review](x48-additional-gaps-and-three-member-research-plan-2026-11-13.md). A specific mechanism and discriminating comparison are still required for each selected package.
+Simulation/translation and temporal consistency already have substantial precedent. Generic missingness handling, probabilistic maritime events, early classification and satellite observation planning also exist. See the [translation review](../../../projects/x48/x48-simulation-translation-literature-review-2026-11-13.md) and [additional literature review](../../../projects/x48/x48-additional-gaps-and-three-member-research-plan-2026-11-13.md). A specific mechanism and discriminating comparison are still required for each selected package.
 
 ### Additional classification targets and label limits
 
@@ -281,9 +283,9 @@ The project is planned around three students, approximately 6-8 implementation m
 
 ## 10. Current protocol and review history
 
-- [Detailed simulation-first workload and review brief, revision 4](x48-simulation-first-workload-and-review-brief.md): full task boundaries, observation assumptions, source support, partition/resampling algorithm and pilot requirements.
-- [Review response and revision log](x48-review-response-and-revision-log.md): accepted, modified and declined suggestions, targeted source checks and methodological assistance acknowledgement.
+- [Detailed simulation-first workload and review brief, revision 4](../../../projects/x48/x48-simulation-first-workload-and-review-brief.md): full task boundaries, observation assumptions, source support, partition/resampling algorithm and pilot requirements.
+- [Review response and revision log](../../../projects/x48/x48-review-response-and-revision-log.md): accepted, modified and declined suggestions, targeted source checks and methodological assistance acknowledgement.
 - [Research module and team criteria](../../../research-module-and-team-criteria.md): individual contribution, data and resource requirements.
-- [Earlier four-page beginner PDF](../../../output/pdf/satellite_vessel_behaviour_project_brief.pdf): literature/introduction reference; predates the simulation-first workload revisions and is not the current protocol.
+- [Earlier four-page beginner PDF](../../../projects/x48/archive/satellite_vessel_behaviour_project_brief.pdf): literature/introduction reference; predates the simulation-first workload revisions and is not the current protocol.
 
 This report and the detailed revision-3 brief now share the simulation-first direction. Future scope changes should update both; earlier real-verification-first conclusions in historical material do not override the supervisor's later decision.

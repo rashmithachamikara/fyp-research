@@ -350,9 +350,9 @@ Do not invent access, class counts, published results, satellite fidelity or per
 
 ## 13. Related workspace material
 
-- [Research module and team criteria](../../../research-module-and-team-criteria.md): governing team/resource context; the user waived the avoid-crime preference for this project.
-- [Earlier X48 literature and feasibility report](x48-satellite-vessel-behaviour-from-synthetic-sequences.md): useful background and references, with an older real-evaluation-first decision gate.
-- [Four-page beginner project PDF](../../../output/pdf/satellite_vessel_behaviour_project_brief.pdf): introductory explanation and study tables; created before the revised simulation-first workload decision.
+- [Research module and team criteria](../../research-module-and-team-criteria.md): governing team/resource context; the user waived the avoid-crime preference for this project.
+- [Earlier X48 literature and feasibility report](../../research-discovery/reports/gaps/x48-satellite-vessel-behaviour-from-synthetic-sequences.md): useful background and references, with an older real-evaluation-first decision gate.
+- [Four-page beginner project PDF](archive/satellite_vessel_behaviour_project_brief.pdf): introductory explanation and study tables; created before the revised simulation-first workload decision.
 - [Review response and revision decisions](x48-review-response-and-revision-log.md): reasoning for accepting, modifying or declining the two reviews' suggestions.
 
 **Current assessment:** Simulation-first remains the approved starting direction. This revision makes the three investigations more attributable and their evaluation more testable, but does not certify novelty or dataset adequacy. The immediate priority is a bounded Brest data/observation pilot and a precise nearest-neighbour comparison, followed by the simplest experiments capable of answering each student's question.
