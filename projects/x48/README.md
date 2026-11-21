@@ -16,4 +16,4 @@ Project working documents live here. The main discovery/gap report stays in [gap
 
 - [Earlier beginner project PDF](archive/satellite_vessel_behaviour_project_brief.pdf): predates the current simulation-first revisions; not the current protocol.
 
-Relocated on 15 November 2026. This reorganisation changes locations and links, not research decisions. The later revision-5 update incorporates assessed recommendations from the external revision-4 review; see the revision log.
+The current brief follows the final Group Ascend proposal (revision 6, 22 November 2026).

@@ -1,7 +1,11 @@
-# X48 review decisions: Revisions 2–5
+# X48 review decisions: Revisions 2–6
 
-**Updated:** 15 November 2026; historical reviews dated 10 November 2026
+**Updated:** 22 November 2026; historical reviews dated 10 November 2026
 **Revised document:** [Simulation-first workload and review brief](x48-simulation-first-workload-and-review-brief.md)
+
+## Revision 6 — Final proposal alignment (22 November 2026)
+
+Source: `Ascend-Satelite-Ship-Detection-Project-Proposal.pdf`, sections 5–6 and appendix. B now prioritises image-derived bursts and tests observed-evidence association separately. Calibrated track corruption is the compute fallback. The current documents specify the member models and primary measures, the proposed spatial settings and the 34-week schedule. The pilot will establish actual data support and resource use.
 
 ## Revision 5 — Assessment of the external revision-4 review (15 November 2026)
 
