@@ -1,7 +1,27 @@
-# X48 review decisions: Revisions 2–4
+# X48 review decisions: Revisions 2–5
 
 **Updated:** 15 November 2026; historical reviews dated 10 November 2026
 **Revised document:** [Simulation-first workload and review brief](x48-simulation-first-workload-and-review-brief.md)
+
+## Revision 5 — Assessment of the external revision-4 review (15 November 2026)
+
+Source: user-supplied `X48-revision-4-review.md` in Downloads. Its recommendations were assessed as critique, not automatically adopted instructions. This section supersedes conflicting earlier protocols; previous decisions remain historical.
+
+| Review recommendation | Decision and revision |
+|---|---|
+| Fixed 1 km field conflicts with long revisit gaps | **Adopt concern; bound the fix.** B uses track-level burst sampling with an explicit known-association assumption and separate association-error sensitivity. The rendered subset has its own coverage contract. This does not solve reacquisition. |
+| Vessel-disjoint splitting can leave few encounters | **Adopt concern; change primary C claim.** C uses chronological held-out periods, with full-episode exclusions, context guards and time-block uncertainty. A/B retain vessel-grouped tests. Audit actual counts; expected retention is not measured data loss. |
+| Wakes may predetermine A's fusion gain | **Modify.** Motion-generated cues are not automatically leakage, but their assumptions must be tested. Add no-wake/varied/held-out settings, independent visual-cue ablations and track-history controls. No realism claim from qualitative clips alone. |
+| Calibrate C's error rates on real clips | **Optional.** First measure rendered tracker failures. Separate natural and injected failures, compare a stronger tracker, and reconsider C if the failure mechanism is absent. |
+| Make real verification mandatory in months 5–7 | **Decline as a requirement.** Optional annotated calibration remains useful, but does not override the approved simulation-only scope or verify activity semantics. |
+| Detector necessarily requires fine-tuning | **Do not assume.** Measure baseline failures; fine-tune if justified. |
+| Simplify statistical evaluation | **Adopt with safeguards.** One primary comparison per member; vessel or predeclared temporal-block paired intervals. Document remaining dependence. Equivalence testing is optional, but non-significance does not establish equivalence. |
+| Nobody owns rendered-versus-noise comparison | **Adopt.** A owns this shared diagnostic; B/C contribute task metrics. |
+| Fix old member references | **Adopt.** Correct remaining B-pair and A-quality wording. Several other cited leftovers had already been fixed on 15 November. |
+| Remove 17 candidates | **Modify.** Retain the user-requested register as explicitly optional alternatives. Only three selected packages enter implementation. |
+| Numeric ratings, publication predictions, universal example minimum | **Not adopted as evidence.** No guaranteed venue, adequacy score or arbitrary few-hundred threshold. Decide from independent counts, error mechanisms, precision and measured resources. |
+
+No new dataset download, model training or real-data validation occurred in this revision. Revision 5 is a bounded design correction, not confirmation that the three contributions are feasible or novel. Review claims about all moving vessels leaving, identity errors occurring only at near-touching sprites, and universally 20–30-second public footage were not adopted as established facts.
 
 ## Revision 4 — Scope correction and contribution expansion (13–15 November 2026)
 
