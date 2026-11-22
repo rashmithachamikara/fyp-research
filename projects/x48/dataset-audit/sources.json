@@ -1,0 +1,14 @@
+[
+  {
+    "file": "ais.zip",
+    "source": "https://zenodo.org/records/1167595/files/%5BP1%5D%20AIS%20Data.zip?download=1",
+    "bytes": 201433686,
+    "md5": "90bec666a3c3474e18bb57676348b655"
+  },
+  {
+    "file": "MaritimeCompositeEvents.tar.gz",
+    "source": "https://zenodo.org/records/2557290/files/MaritimeCompositeEvents.tar.gz?download=1",
+    "bytes": 26417140,
+    "md5": "05e23621b87fcec211a7ff4ed4397b94"
+  }
+]

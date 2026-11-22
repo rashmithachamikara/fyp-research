@@ -9,6 +9,10 @@ Project working documents live here. The main discovery/gap report stays in [gap
 
 ## Supporting research
 
+- [Local Brest dataset audit](dataset-audit/README.md), 22 November 2026. Verified downloads, complete event-to-position coverage, quality checks, exploratory partitions and source-track plots.
+- [Alternative workloads and ranked allocations for movement understanding and dark-vessel monitoring](x48-alternative-workloads-and-allocations-2026-11-22.md), 22 November 2026. Compares eight candidates, maps the 17 registered ideas and gives a pilot for each role.
+- [Fisheries violations, satellite evidence and available datasets](x48-fisheries-violations-and-datasets-2026-11-22.md), 22 November 2026.
+- [Novelty review of A, revised B and C](x48-novelty-review-2026-11-22.md), 22 November 2026. Includes nearest published methods and pilot decision criteria.
 - [Simulation and translation literature review](x48-simulation-translation-literature-review-2026-11-13.md).
 - [Additional gaps and workload alternatives](x48-additional-gaps-and-three-member-research-plan-2026-11-13.md): candidate alternatives; later planning in the current brief takes precedence.
 

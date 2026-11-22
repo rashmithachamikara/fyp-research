@@ -1,0 +1,10 @@
+kind,proposed_group,intervals,supported60_intervals
+pilotBoarding,excluded_cross_partition,166,56
+pilotBoarding,test,1,1
+pilotBoarding,train,563,117
+rendezVous,development,23,1
+rendezVous,excluded_cross_partition,638,100
+rendezVous,test,29,7
+rendezVous,train,2858,186
+tugging,excluded_cross_partition,45,44
+tugging,train,82,68

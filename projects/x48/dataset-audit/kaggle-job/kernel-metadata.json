@@ -1,0 +1,13 @@
+{
+  "id": "rashmithachamikara/x48-brest-dataset-feasibility-audit",
+  "title": "X48 Brest Dataset Feasibility Audit",
+  "code_file": "run_audit.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
