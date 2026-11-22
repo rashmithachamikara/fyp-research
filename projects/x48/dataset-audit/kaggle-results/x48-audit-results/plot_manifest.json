@@ -1,0 +1,305 @@
+[
+  {
+    "kind": "loitering",
+    "event_id": 3478327,
+    "file": "sample_loitering_3478327.png",
+    "start_s": 1457493964,
+    "end_s": 1457497283,
+    "full_duration_s": 3319,
+    "actors": [
+      227580520
+    ]
+  },
+  {
+    "kind": "loitering",
+    "event_id": 2006703,
+    "file": "sample_loitering_2006703.png",
+    "start_s": 1452718669,
+    "end_s": 1452722269,
+    "full_duration_s": 3866,
+    "actors": [
+      227574020
+    ]
+  },
+  {
+    "kind": "loitering",
+    "event_id": 2797640,
+    "file": "sample_loitering_2797640.png",
+    "start_s": 1455177940,
+    "end_s": 1455180610,
+    "full_duration_s": 2670,
+    "actors": [
+      227003050
+    ]
+  },
+  {
+    "kind": "lowSpeed",
+    "event_id": 3437159,
+    "file": "sample_lowSpeed_3437159.png",
+    "start_s": 1457366371,
+    "end_s": 1457366492,
+    "full_duration_s": 121,
+    "actors": [
+      227270000
+    ]
+  },
+  {
+    "kind": "lowSpeed",
+    "event_id": 2707350,
+    "file": "sample_lowSpeed_2707350.png",
+    "start_s": 1454748076,
+    "end_s": 1454748136,
+    "full_duration_s": 60,
+    "actors": [
+      227730220
+    ]
+  },
+  {
+    "kind": "lowSpeed",
+    "event_id": 3938322,
+    "file": "sample_lowSpeed_3938322.png",
+    "start_s": 1459364740,
+    "end_s": 1459364818,
+    "full_duration_s": 78,
+    "actors": [
+      228144000
+    ]
+  },
+  {
+    "kind": "drifting",
+    "event_id": 166048,
+    "file": "sample_drifting_166048.png",
+    "start_s": 1444282219,
+    "end_s": 1444282354,
+    "full_duration_s": 135,
+    "actors": [
+      234056000
+    ]
+  },
+  {
+    "kind": "drifting",
+    "event_id": 2603414,
+    "file": "sample_drifting_2603414.png",
+    "start_s": 1454439375,
+    "end_s": 1454439464,
+    "full_duration_s": 89,
+    "actors": [
+      227142200
+    ]
+  },
+  {
+    "kind": "drifting",
+    "event_id": 960318,
+    "file": "sample_drifting_960318.png",
+    "start_s": 1448019856,
+    "end_s": 1448019946,
+    "full_duration_s": 90,
+    "actors": [
+      228336000
+    ]
+  },
+  {
+    "kind": "trawling",
+    "event_id": 2038266,
+    "file": "sample_trawling_2038266.png",
+    "start_s": 1452861939,
+    "end_s": 1452865539,
+    "full_duration_s": 3684,
+    "actors": [
+      228109000
+    ]
+  },
+  {
+    "kind": "trawling",
+    "event_id": 2640088,
+    "file": "sample_trawling_2640088.png",
+    "start_s": 1454536342,
+    "end_s": 1454536802,
+    "full_duration_s": 460,
+    "actors": [
+      228037600
+    ]
+  },
+  {
+    "kind": "trawling",
+    "event_id": 3537375,
+    "file": "sample_trawling_3537375.png",
+    "start_s": 1457725057,
+    "end_s": 1457728657,
+    "full_duration_s": 4522,
+    "actors": [
+      228195000
+    ]
+  },
+  {
+    "kind": "trawlingMovement",
+    "event_id": 3449797,
+    "file": "sample_trawlingMovement_3449797.png",
+    "start_s": 1457416388,
+    "end_s": 1457417101,
+    "full_duration_s": 713,
+    "actors": [
+      228228800
+    ]
+  },
+  {
+    "kind": "trawlingMovement",
+    "event_id": 3565631,
+    "file": "sample_trawlingMovement_3565631.png",
+    "start_s": 1457891997,
+    "end_s": 1457892370,
+    "full_duration_s": 373,
+    "actors": [
+      228160000
+    ]
+  },
+  {
+    "kind": "trawlingMovement",
+    "event_id": 194370,
+    "file": "sample_trawlingMovement_194370.png",
+    "start_s": 1444358588,
+    "end_s": 1444358801,
+    "full_duration_s": 213,
+    "actors": [
+      227300000
+    ]
+  },
+  {
+    "kind": "underWay",
+    "event_id": 3284311,
+    "file": "sample_underWay_3284311.png",
+    "start_s": 1456831577,
+    "end_s": 1456831686,
+    "full_duration_s": 109,
+    "actors": [
+      228186700
+    ]
+  },
+  {
+    "kind": "underWay",
+    "event_id": 3233612,
+    "file": "sample_underWay_3233612.png",
+    "start_s": 1456699934,
+    "end_s": 1456699994,
+    "full_duration_s": 60,
+    "actors": [
+      228186700
+    ]
+  },
+  {
+    "kind": "underWay",
+    "event_id": 3953442,
+    "file": "sample_underWay_3953442.png",
+    "start_s": 1459405629,
+    "end_s": 1459405690,
+    "full_duration_s": 61,
+    "actors": [
+      227696930
+    ]
+  },
+  {
+    "kind": "rendezVous",
+    "event_id": 528849,
+    "file": "sample_rendezVous_528849.png",
+    "start_s": 1446109284,
+    "end_s": 1446110114,
+    "full_duration_s": 830,
+    "actors": [
+      227574020,
+      227705102
+    ]
+  },
+  {
+    "kind": "rendezVous",
+    "event_id": 377450,
+    "file": "sample_rendezVous_377450.png",
+    "start_s": 1445349625,
+    "end_s": 1445350044,
+    "full_duration_s": 419,
+    "actors": [
+      227981000,
+      227436000
+    ]
+  },
+  {
+    "kind": "rendezVous",
+    "event_id": 3234239,
+    "file": "sample_rendezVous_3234239.png",
+    "start_s": 1456702727,
+    "end_s": 1456702997,
+    "full_duration_s": 270,
+    "actors": [
+      227574020,
+      227705102
+    ]
+  },
+  {
+    "kind": "tugging",
+    "event_id": 2503625,
+    "file": "sample_tugging_2503625.png",
+    "start_s": 1453969086,
+    "end_s": 1453970926,
+    "full_duration_s": 1840,
+    "actors": [
+      228051000,
+      306862000
+    ]
+  },
+  {
+    "kind": "tugging",
+    "event_id": 3888389,
+    "file": "sample_tugging_3888389.png",
+    "start_s": 1459194885,
+    "end_s": 1459195193,
+    "full_duration_s": 308,
+    "actors": [
+      227006750,
+      249297000
+    ]
+  },
+  {
+    "kind": "tugging",
+    "event_id": 2234182,
+    "file": "sample_tugging_2234182.png",
+    "start_s": 1453410022,
+    "end_s": 1453411217,
+    "full_duration_s": 1195,
+    "actors": [
+      249297000,
+      228051000
+    ]
+  },
+  {
+    "kind": "stopped",
+    "event_id": 1579237,
+    "file": "sample_stopped_1579237.png",
+    "start_s": 1450430484,
+    "end_s": 1450430634,
+    "full_duration_s": 150,
+    "actors": [
+      227736540
+    ]
+  },
+  {
+    "kind": "stopped",
+    "event_id": 1746397,
+    "file": "sample_stopped_1746397.png",
+    "start_s": 1451382785,
+    "end_s": 1451383103,
+    "full_duration_s": 318,
+    "actors": [
+      227705102
+    ]
+  },
+  {
+    "kind": "stopped",
+    "event_id": 2121206,
+    "file": "sample_stopped_2121206.png",
+    "start_s": 1453202765,
+    "end_s": 1453202955,
+    "full_duration_s": 190,
+    "actors": [
+      227580520
+    ]
+  }
+]

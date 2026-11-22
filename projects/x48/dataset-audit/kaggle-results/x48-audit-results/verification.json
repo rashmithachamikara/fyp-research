@@ -1,0 +1,6 @@
+{
+  "spot_checked_actor_intervals": 100,
+  "event_count_and_coverage_cardinality": "passed",
+  "source_interval_convention": "start inclusive, end exclusive",
+  "split": "DuckDB hash(vessel) modulo 100, 70/15/15, exploratory only"
+}

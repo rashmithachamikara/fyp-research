@@ -1,0 +1,57 @@
+[{"stream_name":"stdout","time":9.200243809,"data":"RUNNING download.py\n"}
+,{"stream_name":"stdout","time":105.334503626,"data":"Both source checksums verified.\n"}
+,{"stream_name":"stdout","time":105.36109451,"data":"RUNNING audit.py\n"}
+,{"stream_name":"stdout","time":111.186000574,"data":"event_counts\n"}
+,{"stream_name":"stdout","time":111.904826827,"data":"pair_counts\n"}
+,{"stream_name":"stdout","time":112.037972531,"data":"vessel_split_counts\n"}
+,{"stream_name":"stdout","time":112.08734947,"data":"actor_counts\n"}
+,{"stream_name":"stdout","time":112.624456388,"data":"event_quality\n"}
+,{"stream_name":"stdout","time":127.680513977,"data":"position_quality\n"}
+,{"stream_name":"stdout","time":132.030565332,"data":"duplicate_times\n"}
+,{"stream_name":"stdout","time":147.317736377,"data":"cadence\n"}
+,{"stream_name":"stdout","time":152.600102513,"data":"daily_coverage\n"}
+,{"stream_name":"stdout","time":155.154740422,"data":"static_metadata\n"}
+,{"stream_name":"stdout","time":155.55973777,"data":"position_static_overlap\n"}
+,{"stream_name":"stdout","time":155.559793276,"data":"Joining every event actor to original timestamp support\n"}
+,{"stream_name":"stdout","time":211.319307168,"data":"event_position_support\n"}
+,{"stream_name":"stdout","time":211.521073422,"data":"supported_split_counts\n"}
+,{"stream_name":"stdout","time":212.134837749,"data":"event_support_examples\n"}
+,{"stream_name":"stdout","time":216.355636172,"data":"Saved source-position plots\n"}
+,{"stream_name":"stdout","time":219.778782871,"data":"RUNNING checks.py\n"}
+,{"stream_name":"stdout","time":220.256494254,"data":"vessel_split_counts\n"}
+,{"stream_name":"stdout","time":220.483409891,"data":"supported_split_counts\n"}
+,{"stream_name":"stdout","time":220.677267829,"data":"supported_durations\n"}
+,{"stream_name":"stdout","time":221.796586701,"data":"sample_label_overlap\n"}
+,{"stream_name":"stdout","time":221.839736477,"data":"pair_split_counts\n"}
+,{"stream_name":"stdout","time":224.758264634,"data":"All independent checks passed\n"}
+,{"stream_name":"stdout","time":224.839964898,"data":"RUNNING further_checks.py\n"}
+,{"stream_name":"stdout","time":225.168409483,"data":"1. Group related labels into candidate operations\n"}
+,{"stream_name":"stdout","time":234.883359412,"data":"operation_counts_gap_0s\n"}
+,{"stream_name":"stdout","time":237.730037992,"data":"operation_counts_gap_300s\n"}
+,{"stream_name":"stdout","time":240.513841642,"data":"operation_counts_gap_1800s\n"}
+,{"stream_name":"stdout","time":240.51390151,"data":"2. Check implied motion against reported motion\n"}
+,{"stream_name":"stdout","time":253.032767569,"data":"motion_quality\n"}
+,{"stream_name":"stdout","time":253.061372944,"data":"largest_position_jumps\n"}
+,{"stream_name":"stdout","time":257.329674037,"data":"course_agreement\n"}
+,{"stream_name":"stdout","time":279.48789587,"data":"track_sessions_gap_3600s\n"}
+,{"stream_name":"stdout","time":301.740391663,"data":"track_sessions_gap_21600s\n"}
+,{"stream_name":"stdout","time":323.847206375,"data":"track_sessions_gap_86400s\n"}
+,{"stream_name":"stdout","time":323.847464101,"data":"4. Continuous source support at multiple durations\n"}
+,{"stream_name":"stdout","time":347.867705466,"data":"continuous_runs_gap_10s\n"}
+,{"stream_name":"stdout","time":370.629923129,"data":"continuous_runs_gap_60s\n"}
+,{"stream_name":"stdout","time":392.868172191,"data":"continuous_runs_gap_300s\n"}
+,{"stream_name":"stdout","time":392.868225626,"data":"5. Vessel splits and later-time splits at operation level\n"}
+,{"stream_name":"stdout","time":393.432159801,"data":"operation_vessel_split_seed_17\n"}
+,{"stream_name":"stdout","time":393.950534762,"data":"operation_vessel_split_seed_29\n"}
+,{"stream_name":"stdout","time":394.505392035,"data":"operation_vessel_split_seed_43\n"}
+,{"stream_name":"stdout","time":394.557773801,"data":"operation_time_split\n"}
+,{"stream_name":"stdout","time":394.557802291,"data":"3. Plot randomly selected examples and similar alternatives\n"}
+,{"stream_name":"stdout","time":403.281489069,"data":"Further checks complete\n"}
+,{"stream_name":"stdout","time":406.430303661,"data":"{\"status\": \"complete\", \"elapsed_seconds\": 405.1061420440674}\n"}
+,{"stream_name":"stderr","time":409.35157955,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":409.35168682,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":409.725076969,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":409.725112113,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":411.090320053,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":412.75997829,"data":"[NbConvertApp] Writing 337775 bytes to __results__.html\n"}
+]

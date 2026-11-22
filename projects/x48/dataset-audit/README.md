@@ -2,7 +2,7 @@
 
 Run date 22 November 2026. This is an exploratory assessment of the available data before selecting student workloads.
 
-Additional checks 1–5 have been submitted to a private Kaggle CPU job. [Run details and outputs](KAGGLE-RUN.md).
+Additional checks 1–5 completed in a private Kaggle CPU job. [Results and interpretation](KAGGLE-RESULTS.md) · [Run details](KAGGLE-RUN.md).
 
 ## What was completed
 
@@ -92,7 +92,7 @@ Example plots show original fixes connected for readability. The line segments d
 
 1. Define independent operations or voyages and count them after grouping overlapping/repeated intervals.
 2. Inspect representative positives, ambiguous cases and similar alternatives. Check positional jumps and whether speed/course values agree with motion derived from positions.
-3. Establish simple task-specific baselines and determine which labels rely on vessel type or geography unavailable to the proposed input.
+3. Compare motion alone, mapped geographic context alone, and both together. A georeferenced camera allows the model to look up context at a detected vessel’s estimated position. Vessel type requires a separate source or visual estimate.
 4. Compare recording schedules on a source-supported subset, including missed events and varying start phase.
 5. Measure pixel-scale visibility for a declared optical camera before rendering or training image models.
 

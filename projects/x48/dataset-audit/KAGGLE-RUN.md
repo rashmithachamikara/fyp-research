@@ -1,6 +1,6 @@
 # Kaggle execution
 
-The private CPU job was submitted as version 1 on 22 November 2026. The Kaggle CLI subsequently reported `KernelWorkerStatus.RUNNING`.
+The private CPU job was submitted as version 1 on 22 November 2026 and completed successfully in 405.1 seconds. The results were downloaded and verified. [Findings and limitations](KAGGLE-RESULTS.md).
 
 [Open the Kaggle run](https://www.kaggle.com/code/rashmithachamikara/x48-brest-dataset-feasibility-audit)
 
@@ -14,7 +14,7 @@ The job first reproduces the local audit, then runs the additional dataset check
 
 The script downloads the public source archives directly from Zenodo and verifies their checksums. Intermediate datasets remain in the Kaggle temporary directory. Results are written to `/kaggle/working/x48-audit-results/` and `/kaggle/working/x48-audit-results.zip`, including partial results if a later stage fails.
 
-The submission uses a CPU, with internet enabled. GPU is disabled. The output includes CSV tables, PNG plots, source manifests, scripts, a completion status and timing records. All new SQL stages and plotting paths passed a small fixture test, including nested intervals and reversed actor ordering. Full remote outputs remain pending until the job completes.
+The submission used a CPU, with internet enabled. GPU was disabled. The output includes CSV tables, PNG plots, source manifests, scripts, a completion status and timing records. All new SQL stages and plotting paths passed a small fixture test, including nested intervals and reversed actor ordering. The complete remote archive contains 78 files and passed its integrity check.
 
 ## Local files
 

@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 178.11281061172485,
+  "operation_counts": [
+    3970370,
+    705511,
+    369269
+  ],
+  "operation_count_order_check": "passed",
+  "operation_source_interval_total": 3970370,
+  "motion_nonnegative_check": "passed"
+}
