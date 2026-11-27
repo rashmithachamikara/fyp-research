@@ -5,6 +5,8 @@
 
 ## Revision 6 — Final proposal alignment (22 November 2026)
 
+**Reviewer clarification, 27 November 2026.** The earlier novelty review imposed an original-algorithm expectation beyond the supervisor’s criterion. The [corrected review](x48-novelty-review-2026-11-22.md) identifies a transfer and baseline for the revision 6 roles. The [handover](HANDOVER.md) applies the same criterion to the later shortlist. Literature support for an application gap and measured improvement are recorded separately.
+
 Source: `Ascend-Satelite-Ship-Detection-Project-Proposal.pdf`, sections 5–6 and appendix. B now prioritises image-derived bursts and tests observed-evidence association separately. Calibrated track corruption is the compute fallback. The current documents specify the member models and primary measures, the proposed spatial settings and the 34-week schedule. The pilot will establish actual data support and resource use.
 
 ## Revision 5 — Assessment of the external revision-4 review (15 November 2026)

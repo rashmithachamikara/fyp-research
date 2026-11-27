@@ -8,6 +8,8 @@
 **Stage:** Proposed research design; no implementation results are claimed.  
 **Supervisor direction, as reported by the team:** Start with simulation only; move to real-satellite verification later if possible.
 
+**Individual contribution standard:** Each member may develop a new method or transfer an established method to a previously undemonstrated vessel-observation application and show better results against the closest relevant baseline. Report the prior application, the student’s trained method and the held-out comparison for each role. In this simulation-first phase, the measured improvement applies to the tested observation conditions.
+
 > **Scope precedence:** This document records the latest direction. Earlier X48 notes and the four-page PDF treated real-footage evaluation as an initial go/no-go requirement. That requirement is superseded for the approved simulation-first starting scope. Real-data access is now an optional extension, while accessible simulation inputs and a defensible synthetic evaluation remain essential.
 
 The final proposal specifies the three member studies below. The three-week pilot measures class support, label-changing tracking errors and compute before the team fixes the experimental scope.
