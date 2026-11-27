@@ -3,6 +3,8 @@
 **Purpose:** Self-contained handoff for another agent to review and improve the project scope, research contribution, workload distribution and evaluation.
 
 **Updated:** 22 November 2026, revision 6, aligned with Group Ascend’s final proposal.
+
+**Reviewer update, 27 November:** The [teammate handover](HANDOVER.md) records subsequent dataset findings and the proposed alternatives to this formal allocation.
 **Stage:** Proposed research design; no implementation results are claimed.  
 **Supervisor direction, as reported by the team:** Start with simulation only; move to real-satellite verification later if possible.
 

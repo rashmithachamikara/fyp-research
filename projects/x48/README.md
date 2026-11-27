@@ -2,9 +2,17 @@
 
 Project working documents live here. The main discovery/gap report stays in [gaps](../../research-discovery/reports/gaps/x48-satellite-vessel-behaviour-from-synthetic-sequences.md).
 
-## Current planning
+## Start here for teammate review
 
-- [Workload and review brief](x48-simulation-first-workload-and-review-brief.md): current proposed scope, allocation and evaluation protocol.
+1. [Teammate handover, 27 November 2026](HANDOVER.md) covers the post-audit shortlist, related aircraft and road-vehicle methods, the satellite detection alternative and the decisions still open.
+2. [Completed Kaggle checks](dataset-audit/KAGGLE-RESULTS.md) and the [local audit](dataset-audit/README.md) give the measured counts, grouping rules, limitations and reproduction steps.
+3. [Team and module criteria](../../research-module-and-team-criteria.md) describe the individual research contributions and available resources.
+
+The audit summaries, scripts and Kaggle result bundle are tracked in the repository. Raw downloads and local working files are excluded. The linked reports are sufficient for a desk review.
+
+## Formal proposal
+
+- [Workload and review brief](x48-simulation-first-workload-and-review-brief.md) records revision 6 and its original A/B/C allocation. The later alternatives are pending team selection.
 - [Review decisions and revision log](x48-review-response-and-revision-log.md): history and superseded decisions.
 
 ## Supporting research

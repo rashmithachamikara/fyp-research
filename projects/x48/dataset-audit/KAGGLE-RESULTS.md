@@ -48,6 +48,8 @@ The result supports bounded sampling experiments after selecting and cleaning so
 
 ## 4. Evaluation on unseen vessels remains difficult for pair activities
 
+The full archive has **3,548 rendezvous intervals across 302 distinct unordered vessel pairs**. Repeated meetings of the same two vessels increase the interval count. The smaller pair counts below refer only to test partitions in which both actors were held out. [Full-archive counts](results/pair_counts.csv)
+
 Across three predefined vessel partitions, loitering retains **416–828 test groups across 74–75 vessels**. Rendezvous retains **4–27 test groups across 3–4 distinct pairs**. Tugging has no development groups in any of the three splits and no test groups in one split. Trawling retains **20–34 test groups across 11–12 vessels**.
 
 All figures use the five-minute grouping and precede source-quality filtering. They assess partition sensitivity, not model performance or a chosen final split. For pair events, every actor must belong to the same partition, with crossing pairs excluded.
